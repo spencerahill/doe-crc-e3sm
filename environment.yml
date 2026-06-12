@@ -1,0 +1,41 @@
+# Create the conda environment via `conda env create -f environment.yml`,
+# then `conda activate doe-crc`.
+name: doe-crc
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  # Core python
+  - python
+  - pip
+  # Scientific python
+  - xarray
+  - cftime
+  - netcdf4
+  - scipy
+  - dask
+  - scikit-learn
+  - eofs
+  - ruptures
+  - pymannkendall
+  - statsmodels
+  - uxarray
+  - numba
+  - numbagg
+  # Plotting
+  - matplotlib
+  - nc-time-axis
+  # Jupyter
+  - jupyterlab
+  - jupyter
+  - jupyterlab_code_formatter
+  - nodejs
+  # Code checking
+  - black
+  - isort
+  - flake8
+  # Interactive object inspection (`import pdir` in the older notebooks)
+  - pdir2
+  # From pip
+  - pip:
+    - faceted

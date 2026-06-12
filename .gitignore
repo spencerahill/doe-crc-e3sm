@@ -1,0 +1,6 @@
+# Raw model output goes under data/ but stays out of git; the small derived
+# netCDF is tracked.
+data/*
+!data/derived/
+!data/derived/**
+.ipynb_checkpoints/
